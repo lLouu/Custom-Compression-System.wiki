@@ -7,7 +7,7 @@ headers/common/
 1 ko
 
 ## Content
-#### struct option (typedef option)
+### struct option (typedef option)
 list of the options
 #### char mode
 0 for decompression ; 1 for compression
