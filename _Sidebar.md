@@ -1,0 +1,1 @@
+### [Code Documentation](https://github.com/lLouu/Custom-Compression-System/wiki/Code-Documentation)
