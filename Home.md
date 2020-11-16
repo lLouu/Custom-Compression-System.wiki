@@ -4,5 +4,8 @@ This repository is about a first-application-project, inspired by a class projec
 
 This project has as the main goal to be able to compress any files by using huffman's tree and C language.
 
-## Last updates
+## Last Wiki updates
 
+**16/11/2020**
+Creation of the wiki
+Documentation about the files in Code documentation section (Add of Structure and Prototype sections)
