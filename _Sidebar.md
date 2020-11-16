@@ -1,4 +1,4 @@
-### [Code Documentation](https://github.com/lLouu/Custom-Compression-System/wiki/Code-Documentation)
+## [Code Documentation](https://github.com/lLouu/Custom-Compression-System/wiki/Code-Documentation)
 
 ### [Prototype](https://github.com/lLouu/Custom-Compression-System/wiki/Prototype)
  - #### ["Basic" files](https://github.com/lLouu/Custom-Compression-System/wiki/Basic-files)
