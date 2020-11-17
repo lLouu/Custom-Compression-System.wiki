@@ -1,10 +1,10 @@
 # "Dictionary" files
 
 ## Internal include (headers/dictionary.h)
- - prototype/tree_proto.h
+ - [prototype/tree_proto.h](https://github.com/lLouu/Custom-Compression-System/wiki/Tree-files)
 
 ## External include (headers/prototype/dictionary_proto.h)
- - basic_proto.h
+ - [basic_proto.h](https://github.com/lLouu/Custom-Compression-System/wiki/Basic-files)
 
 ## Public functions
  - void register_dico(FILE* output_file, const dico* d)
