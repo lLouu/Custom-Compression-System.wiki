@@ -1,7 +1,7 @@
 # "Error" files
 
 ## Internal include (headers/error.h)
- - common/header.h
+ - [common/header.h](https://github.com/lLouu/Custom-Compression-System/wiki/Header)
  - <math.h>
 
 ## Internal definition
@@ -27,4 +27,4 @@
 **No External Include**
 
 ## Public functions
- - void error(const int code_error, const int file_weight, const int file_id, const int error_id)
+ - [void error(const int code_error, const int file_weight, const int file_id, const int error_id)](https://github.com/lLouu/Custom-Compression-System/wiki/error)
