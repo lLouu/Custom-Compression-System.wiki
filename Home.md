@@ -6,6 +6,10 @@ This project has as the main goal to be able to compress any files by using huff
 
 ## Last Wiki updates
 
+**17/11/2020**
+
+Linkage between sub-pages
+
 **16/11/2020**
 
 Creation of the wiki
