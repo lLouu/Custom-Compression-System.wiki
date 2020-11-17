@@ -1,8 +1,10 @@
 # int secure_size(const char_SLL* c)
 
 ### Parameters
-**const char_SLL* c**
+**const char_SLL\* c**
+
 _Copied parameter_
+
 The char_SLL we want to know the size
 
 ### Return
