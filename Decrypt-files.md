@@ -7,4 +7,4 @@
 **No External Include**
 
 ## Public functions
- - void decrypt(const char* input_path, const char* tree_path, const char* output_path)
+ - [void decrypt(const char* input_path, const char* tree_path, const char* output_path)](https://github.com/lLouu/Custom-Compression-System/wiki/decrypt)
