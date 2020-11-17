@@ -3,16 +3,16 @@
 ## Internal include (headers/basic.h)
 
  - common/header.h
- - common/struct.h
+ - [common/struct.h](https://github.com/lLouu/Custom-Compression-System/wiki/Struct.h)
 
- - prototype/error_proto.h
+ - [prototype/error_proto.h](https://github.com/lLouu/Custom-Compression-System/wiki/Error-files)
 
 ## External include (headers/prototype/basic_proto.h)
 
  - ../common/header.h
- - ../common/struct.h
+ - [../common/struct.h](https://github.com/lLouu/Custom-Compression-System/wiki/Struct.h)
 
- - ../prototype/error_proto.h
+ - [../prototype/error_proto.h](https://github.com/lLouu/Custom-Compression-System/wiki/Error-files)
 
 ## Public functions
  - occurence* create_occ()
