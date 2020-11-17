@@ -8,5 +8,5 @@
 **No External Include**
 
 ## Public functions
- - void encrypt(const char* input_path, const char* tree_path, const char* output_path)
- - void encrypt_without_compression(const char* input_path, const char* tree_path, const char* output_path)
+ - [void encrypt(const char* input_path, const char* tree_path, const char* output_path)](https://github.com/lLouu/Custom-Compression-System/wiki/encrypt)
+ - [void encrypt_without_compression(const char* input_path, const char* tree_path, const char* output_path)](https://github.com/lLouu/Custom-Compression-System/wiki/encrypt_without_compression)
