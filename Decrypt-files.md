@@ -1,7 +1,7 @@
 # "Decrypt" files
 
 ## Internal include (headers/decrypt.h)
- - prototype/dictionary_proto.h
+ - [prototype/dictionary_proto.h](https://github.com/lLouu/Custom-Compression-System/wiki/Dictionary-Files)
 
 ## External include (headers/prototype/decrypt_proto.h)
 **No External Include**
