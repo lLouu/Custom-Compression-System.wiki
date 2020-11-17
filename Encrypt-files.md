@@ -1,7 +1,7 @@
 # "Encrypt" files
 
 ## Internal include (headers/encrypt.h)
- - prototype/dictionary_proto.h
+ - [prototype/dictionary_proto.h](https://github.com/lLouu/Custom-Compression-System/wiki/Dictionary-Files)
  - <math.h>
 
 ## External include (headers/prototype/basic_proto.h)
